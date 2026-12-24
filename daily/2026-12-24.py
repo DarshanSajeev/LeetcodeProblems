@@ -1,1 +1,6 @@
-File created on 2026-12-24
+class Solution {
+public:
+    int bulbSwitch(int n) {
+        return sqrt(n);
+    }
+};
