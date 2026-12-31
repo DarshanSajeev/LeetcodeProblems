@@ -1,1 +1,3 @@
-File created on 2026-12-31
+class Solution:
+    def findCenter(self, A: List[List[int]]) -> int:
+        return next(x for x in A[0] if x in A[1])
